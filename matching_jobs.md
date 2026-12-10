@@ -1,6 +1,6 @@
-# Pega Job Search Results (2026-12-03)
+# Pega Job Search Results (2026-12-10)
 
-**Jobs Meeting Criteria:** 39
+**Jobs Meeting Criteria:** 50
 
 ## ✅ Approved Jobs (Correct Location)
 
@@ -77,86 +77,130 @@
 > **Analyst Reasoning:** Pega keywords found.
 
 ### 19. [Job Post](https://www.linkedin.com/jobs/view/pega-application-developer-at-accenture-federal-services-4496537506)
-> **Company:** Not Found | **Location:** united states | **Salary:** $65,900
-> **Analyst Reasoning:** Pega keywords found.
-
-### 20. [Job Post](https://www.linkedin.com/jobs/view/pega-lead-system-lsa-at-apetan-consulting-llc-4497857188)
-> **Company:** Not Found | **Location:** united states | **Salary:** $152,000 - $162,000
-> **Analyst Reasoning:** Pega keywords found.
-
-### 21. [Job Post](https://www.linkedin.com/jobs/view/pega-developer-senior-at-booz-allen-hamilton-4496544038)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 22. [Job Post](https://www.linkedin.com/jobs/view/architecture-delivery-director-at-smbc-group-4497686591)
+### 20. [Job Post](https://www.linkedin.com/jobs/view/pega-developer-senior-at-booz-allen-hamilton-4496544038)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 23. [Job Post](https://www.linkedin.com/jobs/view/senior-application-architects-at-centene-corporation-4496544360)
+### 21. [Job Post](https://www.linkedin.com/jobs/view/architecture-delivery-director-at-smbc-group-4497686591)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 24. [Job Post](https://www.linkedin.com/jobs/view/junior-test-engineer-dea-at-hatch-i-t-4495091585)
+### 22. [Job Post](https://www.linkedin.com/jobs/view/senior-application-architects-at-centene-corporation-4496544360)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 25. [Job Post](https://www.linkedin.com/jobs/view/senior-technical-support-engineer-integration-at-pegasystems-4486206188)
+### 23. [Job Post](https://www.linkedin.com/jobs/view/junior-test-engineer-dea-at-hatch-i-t-4495091585)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 26. [Job Post](https://www.linkedin.com/jobs/view/pega-business-architect-at-smbc-group-4497698015)
+### 24. [Job Post](https://www.linkedin.com/jobs/view/senior-technical-support-engineer-integration-at-pegasystems-4486206188)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 27. [Job Post](https://www.linkedin.com/jobs/view/pega-lead-business-architect-at-smbc-group-4497684740)
+### 25. [Job Post](https://www.linkedin.com/jobs/view/pega-business-architect-at-smbc-group-4497698015)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 28. [Job Post](https://www.linkedin.com/jobs/view/chief-data-and-analytics-office-cdao-analytics-solutions-senior-associate-at-jpmorganchase-4472163206)
+### 26. [Job Post](https://www.linkedin.com/jobs/view/pega-lead-business-architect-at-smbc-group-4497684740)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 27. [Job Post](https://www.linkedin.com/jobs/view/chief-data-and-analytics-office-cdao-analytics-solutions-senior-associate-at-jpmorganchase-4472163206)
 > **Company:** Analytics Solutions Senior Associate | **Location:** united states | **Salary:** $109,250.00
 > **Analyst Reasoning:** Pega keywords found.
 
-### 29. [Job Post](https://www.linkedin.com/jobs/view/pega-lsa-technical-architect-remote-at-gandiv-insights-llc-4497820159)
-> **Company:** Technical Architect | **Location:** united states | **Salary:** Not Specified
-> **Analyst Reasoning:** Pega keywords found.
-
-### 30. [Job Post](https://www.linkedin.com/jobs/view/pega-architect-at-machine-learning-technologies-llc-4496644431)
+### 28. [Job Post](https://www.linkedin.com/jobs/view/pega-architect-at-machine-learning-technologies-llc-4496644431)
 > **Company:** Not Found | **Location:** united states | **Salary:** $79
 > **Analyst Reasoning:** Pega keywords found.
 
-### 31. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480105902)
+### 29. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480105902)
 > **Company:** Global Employer Services Technology | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 32. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480126042)
+### 30. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480126042)
 > **Company:** Global Employer Services Technology | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 33. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480109743)
+### 31. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480109743)
 > **Company:** Global Employer Services Technology | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 34. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480110721)
+### 32. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480110721)
 > **Company:** Global Employer Services Technology | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 35. [Job Post](https://www.linkedin.com/jobs/view/qa-tester-lead-senior-pega-qa-experience-remote-at-gandiv-insights-llc-4497688535)
-> **Company:** Pega QA experience | **Location:** united states | **Salary:** Not Specified
-> **Analyst Reasoning:** Pega keywords found.
-
-### 36. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480105904)
+### 33. [Job Post](https://www.linkedin.com/jobs/view/manager-principal-software-engineer-global-employer-services-technology-at-deloitte-4480105904)
 > **Company:** Global Employer Services Technology | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 37. [Job Post](https://www.linkedin.com/jobs/view/head-of-pega-center-of-excellence-at-smbc-group-4497688777)
+### 34. [Job Post](https://www.linkedin.com/jobs/view/head-of-pega-center-of-excellence-at-smbc-group-4497688777)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 38. [Job Post](https://www.linkedin.com/jobs/view/commercial-counsel-senior-business-officer-at-pegasystems-4459566596)
+### 35. [Job Post](https://www.linkedin.com/jobs/view/commercial-counsel-senior-business-officer-at-pegasystems-4459566596)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
-### 39. [Job Post](https://www.linkedin.com/jobs/view/senior-technical-support-engineer-integration-at-pegasystems-4486201418)
+### 36. [Job Post](https://www.linkedin.com/jobs/view/senior-technical-support-engineer-integration-at-pegasystems-4486201418)
 > **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 37. [Job Post](https://www.linkedin.com/jobs/view/lead-pega-developer-vice-president-at-citi-4491112294)
+> **Company:** Vice President | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 38. [Job Post](https://www.linkedin.com/jobs/view/lead-pega-architect-at-state-farm-4499615435)
+> **Company:** Not Found | **Location:** united states | **Salary:** $120,000 - $170,000
+> **Analyst Reasoning:** Pega keywords found.
+
+### 39. [Job Post](https://www.linkedin.com/jobs/view/lead-pega-architect-at-state-farm-4499613683)
+> **Company:** Not Found | **Location:** united states | **Salary:** $120,000 - $170,000
+> **Analyst Reasoning:** Pega keywords found.
+
+### 40. [Job Post](https://www.linkedin.com/jobs/view/pega-decision-engineer-at-citizens-4500411315)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 41. [Job Post](https://www.linkedin.com/jobs/view/lead-pega-architect-at-state-farm-4499624125)
+> **Company:** Not Found | **Location:** united states | **Salary:** $120,000 - $170,000
+> **Analyst Reasoning:** Pega keywords found.
+
+### 42. [Job Post](https://www.linkedin.com/jobs/view/pega-admin-at-tata-consultancy-services-4448596296)
+> **Company:** Not Found | **Location:** united states | **Salary:** $100,000-$120,000
+> **Analyst Reasoning:** Pega keywords found.
+
+### 43. [Job Post](https://www.linkedin.com/jobs/view/pega-developer-us-at-td-4490740892)
+> **Company:** Not Found | **Location:** united states | **Salary:** $98,160 - $159,270
+> **Analyst Reasoning:** Pega keywords found.
+
+### 44. [Job Post](https://www.linkedin.com/jobs/view/pega-ai-cdh-software-engineer-consultant-remote-nc-az-fl-tx-at-first-citizens-bank-4491523991)
+> **Company:** Software Engineer Consultant- Remote (NC, AZ, FL, TX) | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 45. [Job Post](https://www.linkedin.com/jobs/view/pega-ai-cdh-software-engineer-consultant-remote-nc-az-fl-tx-at-first-citizens-bank-4491533579)
+> **Company:** Software Engineer Consultant- Remote (NC, AZ, FL, TX) | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 46. [Job Post](https://www.linkedin.com/jobs/view/pega-developer-at-interon-it-solutions-4498245147)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 47. [Job Post](https://www.linkedin.com/jobs/view/pega-application-developer-at-caci-international-inc-4493805780)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 48. [Job Post](https://www.linkedin.com/jobs/view/pega-application-developer-at-accenture-federal-services-4492740515)
+> **Company:** Not Found | **Location:** united states | **Salary:** Not Specified
+> **Analyst Reasoning:** Pega keywords found.
+
+### 49. [Job Post](https://www.linkedin.com/jobs/view/lead-pega-architect-at-state-farm-4499625159)
+> **Company:** Not Found | **Location:** united states | **Salary:** $120,000 - $170,000
+> **Analyst Reasoning:** Pega keywords found.
+
+### 50. [Job Post](https://www.linkedin.com/jobs/view/senior-pega-developer-platform-support-6643197-at-accenture-4497395365)
+> **Company:** Platform Support 6643197 | **Location:** united states | **Salary:** Not Specified
 > **Analyst Reasoning:** Pega keywords found.
 
